@@ -1,53 +1,122 @@
-# Hi there 👋, I'm Kumkum Kumari
+# 👋 Hey there! I'm Kumkum Kumari
 
-**UI/UX Designer & Frontend Developer (React)** | Final-year **BCA** student at **Sarala Birla University** (CGPA: 9.65/10)  
-Focused on turning user needs into clear, interactive web experiences and clean design systems[cite: 1].
+### UI/UX Designer | Frontend Developer (React)
 
-- 🎓 Pursuing **BCA (Expected 2027)** • 90.3% (Class XII) • 97.0% (Class X)[cite: 1]
-- 💻 Building with **React, JavaScript (ES6+), HTML5, CSS3, C, C++, Python** & **DSA**[cite: 1]
-- 🎨 Designing in **Figma & Canva** — user research, wireframing, prototyping & IA[cite: 1]
-- 💼 Former **UI/UX Design Virtual Intern @ DecodeLabs** (June–July 2026)[cite: 1]
-- 🏆 Hackathon Team Leader (**Ranchi Hacks ’26**, **Idea8thon — Sanjeevni**) & **AVISHKAAR Season 3** finalist/participant[cite: 1]
+**Designing meaningful experiences. Building interactive solutions.**
+
+I'm a UI/UX Designer and Frontend Developer passionate about creating intuitive, visually engaging, and user-friendly digital experiences. I enjoy transforming ideas into functional interfaces through thoughtful design and clean code.
+
+- 🎨 Exploring the intersection of **UI/UX Design and Frontend Development**
+- 💻 Building responsive and interactive web applications with **React & JavaScript**
+- 🧩 Interested in **User Research, Design Systems, and Problem Solving**
+- 🚀 Constantly learning, experimenting, and turning ideas into projects
+- 🤝 Open to collaboration, internships, and exciting opportunities
 
 ---
 
-## 🛠️ Tech Stack & Tools
+## 💻 Tech Stack & Tools
 
-- **Frontend:** React, JavaScript (ES6+), HTML5, CSS3[cite: 1]
-- **UI/UX & Design:** Figma, Canva, Wireframing, Prototyping, User Research, Information Architecture[cite: 1]
-- **Languages & CS:** C, C++, Python, Data Structures & Algorithms (DSA)[cite: 1]
+### Frontend Development
+
+\<p> \<img src="[https://skillicons.dev/icons?i=html,css,js,react,vite](https://skillicons.dev/icons?i=html,css,js,react,vite)" /> \</p>
+
+### Programming Languages
+
+\<p> \<img src="[https://skillicons.dev/icons?i=c,cpp,python](https://skillicons.dev/icons?i=c,cpp,python)" /> \</p>
+
+### UI/UX Design & Development Tools
+
+\<p>
+\<img src="[https://skillicons.dev/icons?i=figma,canva,git,github,vscode](https://skillicons.dev/icons?i=figma,canva,git,github,vscode)" />
+\</p>
+
+**Design Skills:** User Research • Wireframing • Prototyping • Information Architecture • UI Design • UX Design
+
+**Development Skills:** Responsive Design • DOM Manipulation • JavaScript ES6+ • React Components • DSA
 
 ---
 
 ## 🚀 Featured Projects
 
-- **Vidyasarthi — Authority Command Portal** (`React`, `Figma`)  
-  School issue tracking, AI priority sorting, block-level reporting & dashboard workflows.  
-  [Live Demo](https://vidyasarthi-k705.onrender.com) • [Figma Prototype](https://www.figma.com/proto/2rz4nkwiJwNYRmzCDAtcH7/minor-project?node-id=6-2&viewport=347%2C389%2C0.05&t=Qhck3lgReY8dNEAE-1&scaling=min-zoom&content-scaling=fixed&starting-point-node-id=6%3A2&page-id=0%3A1)[cite: 1]
+### 01. Vidyasarthi — Authority Command Portal
 
-- **VegGuru — Organic Grocery Mobile UX** (`Figma`, Internship Capstone)  
-  Trust-first grocery shopping flows with farmer verification, recipe pairing & transparent sourcing.  
-  [Figma Prototype](https://www.figma.com/proto/qGFrAPvg8nkjqeh76AB9Kt/VegGuru?node-id=312-1785&viewport=352%2C-13%2C0.35&t=Y0uRH7w7vd8g7qAN-1&scaling=scale-down&content-scaling=fixed&starting-point-node-id=53%3A61&page-id=0%3A1)[cite: 1]
+**React | JavaScript | Figma**
 
-- **Tic-Tac-Toe** (`HTML`, `CSS`, `JavaScript`)  
-  Interactive 3×3 browser game with DOM manipulation, turn state & win/draw evaluation[cite: 1].
+A school issue-tracking platform designed to streamline communication between schools and authorities.
+
+- AI-assisted issue prioritization.
+- Block-level reporting and monitoring.
+- Interactive authority dashboard and issue management workflows.
+
+🔗 [Live Demo](https://vidyasarthi-k705.onrender.com) | 🎨 [Figma Prototype](https://www.figma.com/proto/2rz4nkwiJwNYRmzCDAtcH7/minor-project?node-id=6-2\&viewport=347%2C389%2C0.05\&t=Qhck3lgReY8dNEAE-1\&scaling=min-zoom\&content-scaling=fixed\&starting-point-node-id=6%3A2\&page-id=0%3A1)
+
+### 02. VegGuru — Organic Grocery Mobile UX
+
+**Figma | UI/UX Design | Internship Capstone**
+
+A mobile shopping experience focused on making organic grocery shopping more transparent and trustworthy.
+
+- Farmer verification and product transparency.
+- Recipe pairing and product discovery.
+- Trust-focused shopping experience and intuitive navigation.
+
+🎨 [Explore Figma Prototype](https://www.figma.com/proto/qGFrAPvg8nkjqeh76AB9Kt/VegGuru?node-id=312-1785\&viewport=352%2C-13%2C0.35\&t=Y0uRH7w7vd8g7qAN-1\&scaling=scale-down\&content-scaling=fixed\&starting-point-node-id=53%3A61\&page-id=0%3A1)
+
+### 03. Tic-Tac-Toe
+
+**HTML | CSS | JavaScript**
+
+An interactive browser-based game featuring dynamic gameplay and game-state management.
+
+- DOM manipulation and event handling.
+- Turn-based game logic.
+- Win and draw detection.
 
 ---
 
-## 🏅 Certifications & Highlights
+## 📊 GitHub Analytics
 
-- **Internshala:** UI/UX Design, Graphic Design[cite: 1]
-- **Languages:** English, Hindi (Native)[cite: 1]
+\<p align="center"> \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=kumkum004&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=kumkum004\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)" /> \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=kumkum004&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=kumkum004\&layout=compact\&theme=tokyonight\&hide_border=true)" /> \</p>
+
+\<p align="center"> \<img width="70%" src="[https://github-readme-streak-stats.herokuapp.com/?user=kumkum004&theme=tokyonight&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=kumkum004\&theme=tokyonight\&hide_border=true)" /> \</p>
 
 ---
 
-## 📫 Connect With Me
+## 🏆 Experience & Highlights
 
-- **LinkedIn:** [kumkum-kumari07](https://www.linkedin.com/in/kumkum-kumari07/)[cite: 1]
-- **GitHub:** [kumkum004](https://github.com/kumkum004)[cite: 1]
-- **LeetCode:** [kumukum](https://leetcode.com/u/kumukum/)[cite: 1]
-- **Email:** kumukumkumari@gmail.com
-<!--
+- **UI/UX Design Virtual Intern** — DecodeLabs (June–July 2026)
+- **Team Leadership** — Ranchi Hacks '26
+- **Hackathon Participation** — Idea8thon (Sanjeevni)
+- **Finalist/Participant** — AVISHKAAR Season 3
+- **Certifications** — UI/UX Design & Graphic Design (Internshala)
+
+---
+
+## 🌱 Currently Exploring
+
+- Advanced React and modern frontend development.
+- Better UI/UX practices and design systems.
+- Data Structures and Algorithms.
+- Building real-world projects and improving problem-solving skills.
+
+---
+
+## 🤝 Let's Connect!
+
+I'm always interested in connecting with developers, designers, and people who love building meaningful things.
+
+\<p align="left"> \<a href="[https://www.linkedin.com/in/kumkum-kumari07/](https://www.linkedin.com/in/kumkum-kumari07/)"> \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" /> \</a> \<a href="[https://github.com/kumkum004](https://github.com/kumkum004)"> \<img src="[https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge\&logo=github\&logoColor=white)" /> \</a> \<a href="[https://leetcode.com/u/kumukum/](https://leetcode.com/u/kumukum/)"> \<img src="[https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black](https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge\&logo=leetcode\&logoColor=black)" /> \</a> \<a href="mailto\:kumukumkumari\@gmail.com"> \<img src="[https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" /> \</a> \</p>
+
+---
+
+\<p align="center">
+&#x20; \<i>"Great design makes technology feel effortless."\</i>
+\</p>
+
+\<p align="center">
+&#x20; ⭐ Thanks for visiting my profile! Let's create something awesome together.
+\</p>
+
 **kumkum004/kumkum004** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
 Here are some ideas to get you started:
